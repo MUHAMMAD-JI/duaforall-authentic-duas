@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Embeddable Islamic Widgets — Dua of the Day &amp; Zakat Calculator | DuaForAll</title>
+<meta name="description" content="Free, lightweight Dua of the Day and Zakat Calculator widgets that masjid websites, Islamic schools and community blogs can embed with a single iframe.">
+<style>
+  :root{--bg:#fbf8f1;--card:#fff;--ink:#1d2a24;--muted:#5d6b64;--accent:#0f6b4f;--accent2:#0b4f3a;--gold:#c9a24a;--line:#e6dfcf;--soft:#f3efe4;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  header{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;padding:40px 20px 36px;text-align:center;border-bottom:4px solid var(--gold)}
+  header .ar{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:26px;color:#f1d990;margin:0 0 6px}
+  header h1{margin:0 0 8px;font-size:30px;line-height:1.2}
+  header p{margin:0 auto;max-width:680px;opacity:.92}
+  main{max-width:1180px;margin:0 auto;padding:28px 18px 40px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  section.w{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(20,40,30,.05)}
+  h2{margin:0 0 6px;font-size:21px;color:var(--accent2)}
+  .lead{margin:0 0 14px;color:var(--muted);font-size:14.5px}
+  iframe{width:100%;border:1px solid var(--line);border-radius:14px;background:var(--bg);display:block}
+  .snip{margin-top:14px}
+  .snip label{display:block;font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);margin-bottom:4px}
+  .row{display:flex;gap:8px;align-items:stretch}
+  textarea{flex:1;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;padding:9px 10px;border:1px solid #d6cdb9;border-radius:9px;resize:vertical;min-height:74px;background:var(--soft);color:var(--ink)}
+  button{font:inherit;font-weight:600;font-size:14px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:9px;padding:0 14px;white-space:nowrap}
+  button:hover{background:var(--accent2)}
+  .open{display:inline-block;margin-top:10px;font-size:14px;color:var(--accent2)}
+  .info{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .info h2{font-size:20px}
+  .info ul{padding-left:20px;margin:8px 0}
+  code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:13px}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:10px 18px 34px}
+  footer a{color:var(--accent2);font-weight:600}
+  @media (max-width:860px){.grid{grid-template-columns:1fr}header h1{font-size:25px}.row{flex-direction:column}button{padding:9px 14px}}
+</style>
+</head>
+<body>
+<header>
+  <p class="ar" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <h1>Free Embeddable Islamic Widgets</h1>
+  <p>Add a daily dua or a Zakat calculator to your masjid website, Islamic school page or community blog with one line of code. Free to use, lightweight, mobile-friendly, and no external libraries.</p>
+</header>
+<main>
+  <div class="grid">
+    <section class="w" id="dua">
+      <h2>Dua of the Day</h2>
+      <p class="lead">Shows one verified dua each day from the 93-record Authentic Islamic Duas Open Dataset, with Arabic, transliteration, English translation and source reference. An “Another Dua” button lets visitors browse more.</p>
+      <iframe src="dua-of-the-day.html" title="Dua of the Day widget preview" height="720" loading="lazy"></iframe>
+      <div class="snip">
+        <label for="s1">Embed code</label>
+        <div class="row">
+          <textarea id="s1" readonly spellcheck="false">&lt;iframe src="https://muhammad-ji.github.io/duaforall-authentic-duas/embed/dua-of-the-day.html" title="Dua of the Day by DuaForAll.com" width="100%" height="720" style="border:0;max-width:660px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:13px;"&gt;Source: Authentic Duas Library by &lt;a href="https://duaforall.com/dua-library/"&gt;DuaForAll.com&lt;/a&gt; (CC BY 4.0)&lt;/p&gt;</textarea>
+          <button type="button" data-copy="s1">Copy</button>
+        </div>
+      </div>
+      <a class="open" href="dua-of-the-day.html" target="_blank" rel="noopener">Open widget in a new tab &rarr;</a>
+    </section>
+
+    <section class="w" id="zakat">
+      <h2>Zakat Calculator</h2>
+      <p class="lead">Calculates 2.5% Zakat on cash and bank savings, gold and silver (grams or value), investments, business inventory and receivables, minus short-term liabilities, checked against the gold (87.48 g) or silver (612.36 g) Nisab.</p>
+      <iframe src="zakat-calculator.html" title="Zakat Calculator widget preview" height="720" loading="lazy"></iframe>
+      <div class="snip">
+        <label for="s2">Embed code</label>
+        <div class="row">
+          <textarea id="s2" readonly spellcheck="false">&lt;iframe src="https://muhammad-ji.github.io/duaforall-authentic-duas/embed/zakat-calculator.html" title="Zakat Calculator by DuaForAll.com" width="100%" height="1500" style="border:0;max-width:660px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:13px;"&gt;Full Zakat Guide &amp;amp; Nisab Calculator at &lt;a href="https://duaforall.com/zakat-calculator/"&gt;DuaForAll.com&lt;/a&gt;&lt;/p&gt;</textarea>
+          <button type="button" data-copy="s2">Copy</button>
+        </div>
+      </div>
+      <a class="open" href="zakat-calculator.html" target="_blank" rel="noopener">Open widget in a new tab &rarr;</a>
+    </section>
+  </div>
+
+  <div class="info">
+    <h2>How to embed</h2>
+    <ul>
+      <li>Copy the embed code for the widget you want and paste it into your page’s HTML (in WordPress, use a <em>Custom HTML</em> block).</li>
+      <li>Adjust <code>height</code> if needed; the widgets are responsive and fit narrow columns and phones.</li>
+      <li>Please keep the attribution line. The dua data is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, which asks for credit to DuaForAll.</li>
+      <li>Full documentation: <a href="../EMBED.md">EMBED.md</a> · Dataset: <a href="https://github.com/MUHAMMAD-JI/duaforall-authentic-duas">GitHub repository</a></li>
+    </ul>
+  </div>
+</main>
+<footer>
+  Widgets by <a href="https://duaforall.com/" target="_blank" rel="noopener">DuaForAll.com</a> ·
+  <a href="https://duaforall.com/dua-library/" target="_blank" rel="noopener">Dua Library</a> ·
+  <a href="https://duaforall.com/zakat-calculator/" target="_blank" rel="noopener">Zakat Calculator</a> ·
+  <a href="https://duaforall.com/free-islamic-calculators/" target="_blank" rel="noopener">Free Islamic Calculators</a>
+</footer>
+<script>
+(function(){
+  document.querySelectorAll("button[data-copy]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var t = document.getElementById(b.getAttribute("data-copy"));
+      var done = function(){ var o = b.textContent; b.textContent = "Copied!"; setTimeout(function(){ b.textContent = o; }, 1600); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(t.value).then(done, function(){ t.select(); document.execCommand("copy"); done(); });
+      } else { t.select(); document.execCommand("copy"); done(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
