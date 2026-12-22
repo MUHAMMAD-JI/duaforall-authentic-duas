@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Authentic Islamic Duas Open Dataset"
+abstract: "A verified, machine-readable collection of 93 authentic Islamic supplications (duas) and remembrances across 16 categories, with Arabic text, transliteration, English translation, Quran/Hadith source references, and links to the corresponding DuaForAll pages."
+type: dataset
+version: 1.0.0
+date-released: 2026-12-22
+license: CC-BY-4.0
+url: "https://duaforall.com/dua-library/"
+repository-code: "https://duaforall.com/dua-library/"
+authors:
+  - name: "DuaForAll"
+    website: "https://duaforall.com/"
+keywords:
+  - Islamic duas
+  - supplications
+  - adhkar
+  - Quranic duas
+  - Arabic
+  - open dataset
