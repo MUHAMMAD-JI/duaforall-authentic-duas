@@ -24,9 +24,14 @@ Browse the full collection online in the
 ├── README.md          # this file
 ├── LICENSE            # CC BY 4.0 license text
 ├── CITATION.cff       # citation metadata
-└── data/
-    ├── duas.json      # dataset with metadata header (JSON, UTF-8)
-    └── duas.csv       # same records, one row per dua (CSV, UTF-8, quoted)
+├── EMBED.md           # how to embed the free widgets on your website
+├── data/
+│   ├── duas.json      # dataset with metadata header (JSON, UTF-8)
+│   └── duas.csv       # same records, one row per dua (CSV, UTF-8, quoted)
+└── embed/
+    ├── index.html             # preview of both widgets + copyable embed codes
+    ├── dua-of-the-day.html    # embeddable Dua of the Day widget
+    └── zakat-calculator.html  # embeddable Zakat calculator widget
 ```
 
 ## Categories
@@ -166,6 +171,13 @@ document.querySelector("#dua").textContent = duas[0].arabic;
 ```
 
 > Render Arabic with `dir="rtl"` and `lang="ar"` so diacritics display correctly.
+
+## Free embeddable widgets
+
+Masjid websites, Islamic schools and community blogs can embed a free
+**Dua of the Day** or **Zakat Calculator** widget with a single `<iframe>`.
+See [EMBED.md](EMBED.md) for the embed codes and details, or open the
+[widget preview page](embed/index.html).
 
 ## Related resources on DuaForAll
 
